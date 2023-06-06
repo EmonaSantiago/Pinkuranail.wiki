@@ -1,7 +1,7 @@
 Welcome to the Pinkuranail💅🏽 wiki!
 
 ## Navigeer door deze wiki heen. 
-* 📝 [Debriefing]()
+* 📝 [Debriefing](https://github.com/EmonaSantiago/Pinkuranail/wiki/%F0%9F%93%9D-Debriefing)
 * 📐 [Ontwerp]()
 * 👀 [Analyse]()
 * 🔨 [Bouwen]()
