@@ -4,8 +4,8 @@ Welcome to the Pinkuranail💅🏽 wiki!
 * 📝 [Debriefing](https://github.com/EmonaSantiago/Pinkuranail/wiki/%F0%9F%93%9D-Debriefing)
 * 📐 [Ontwerp](https://github.com/EmonaSantiago/Pinkuranail/wiki/%F0%9F%93%90-Ontwerp)
 * 👀 [Analyse](https://github.com/EmonaSantiago/Pinkuranail/wiki/%F0%9F%91%80-Analyse)
-* 🔨 [Bouwen]()
-* 🔌 [Testen]()
+* 🔨 [Bouwen](https://github.com/EmonaSantiago/Pinkuranail/wiki/%F0%9F%94%A8-Bouwen)
+* 🔌 [Testen](https://github.com/EmonaSantiago/Pinkuranail/wiki/%F0%9F%94%8CTesten)
 * 🎁 [Presentatie]()
 ## Navigeer door deze Repository heen.
 * 💻 [Code](https://github.com/EmonaSantiago/Pinkuranail)
