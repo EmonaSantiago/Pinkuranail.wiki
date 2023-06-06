@@ -6,7 +6,7 @@ Welcome to the Pinkuranail💅🏽 wiki!
 * 👀 [Analyse](https://github.com/EmonaSantiago/Pinkuranail/wiki/%F0%9F%91%80-Analyse)
 * 🔨 [Bouwen](https://github.com/EmonaSantiago/Pinkuranail/wiki/%F0%9F%94%A8-Bouwen)
 * 🔌 [Testen](https://github.com/EmonaSantiago/Pinkuranail/wiki/%F0%9F%94%8CTesten)
-* 🎁 [Presentatie]()
+* 🎁 [Presentatie](https://github.com/EmonaSantiago/Pinkuranail/wiki/%F0%9F%8E%81-Presentatie)
 ## Navigeer door deze Repository heen.
 * 💻 [Code](https://github.com/EmonaSantiago/Pinkuranail)
 * ❌ [Issues](https://github.com/EmonaSantiago/Pinkuranail/issues)
