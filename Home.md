@@ -8,6 +8,6 @@ Welcome to the Pinkuranail💅🏽 wiki!
 * 🔌 [Testen]()
 * 🎁 [Presentatie]()
 ## Navigeer door deze Repository heen.
-* 💻 [Code]()
-* ❌ [Issues]()
-* 🧾 [Github Projects]()
+* 💻 [Code](https://github.com/EmonaSantiago/Pinkuranail)
+* ❌ [Issues](https://github.com/EmonaSantiago/Pinkuranail/issues)
+* 🧾 [Github Projects](https://github.com/users/EmonaSantiago/projects/11/views/1)
